@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Your Year</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #050505;
+      --card: #0f0f0f;
+      --border: #1f1f1f;
+      --accent: #f2a34a;
+      --glow: rgba(242,163,74,0.45);
+      --muted: #9ca3af;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'DM Sans', sans-serif;
+      background: radial-gradient(circle at top, #111, var(--bg));
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+      padding: 80px 24px;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+      margin-bottom: 12px;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 64px;
+      font-size: 1.05rem;
+    }
+
+    .year-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 32px;
+    }
+
+    .year-tile {
+      background: linear-gradient(145deg, #101010, #090909);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 60px 32px;
+      cursor: pointer;
+      transition: transform 0.4s ease, box-shadow 0.4s ease, border 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .year-tile::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, var(--glow), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .year-tile h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .year-tile p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      position: relative;
+    }
+
+    .year-tile:hover {
+      transform: translateY(-14px) scale(1.03);
+      border-color: var(--accent);
+      box-shadow: 0 30px 80px var(--glow);
+    }
+
+    .year-tile:hover::before {
+      opacity: 1;
+    }
+
+    .year-tile:hover h2 {
+      color: var(--accent);
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+    <h1>Select <span>Your Year</span></h1>
+    <p class="subtitle">Choose your academic year to personalize your learning experience</p>
+
+    <section class="year-grid">
+      <div class="year-tile" onclick="location.href='hn6.html'">
+        <h2>Raag 1</h2>
+        <p>Foundations & basics</p>
+      </div>
+
+      <div class="year-tile" onclick="location.href='2nd.html'">
+        <h2>Raag 2</h2>
+        <p>Skill development</p>
+      </div>
+
+      <div class="year-tile" onclick="location.href='3rd.html'">
+        <h2>Raag 3</h2>
+        <p>Advanced techniques</p>
+      </div>
+
+      <div class="year-tile" onclick="location.href='4th.html'">
+        <h2>Raag 4</h2>
+        <p>Mastery & performance</p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
